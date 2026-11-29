@@ -8,7 +8,7 @@ content-type: application/json
 } 
 
 ### Find a user with a given ID
-GET  http://localhost:3000/auth/9999
+GET  http://localhost:3000/auth/7
 content-Content-Type: application/json
 
 ### Find all users with a given email
