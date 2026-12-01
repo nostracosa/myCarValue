@@ -3,24 +3,24 @@ POST http://localhost:3000/auth/signup
 content-type: application/json
 
 {
-  "email": "kiko@example.com",
-  "password": "password123"
+  "email": "ayoub@batrich.com",
+  "password": "batrich_Password"
 } 
 
 ### Find a user with a given ID
-GET  http://localhost:3000/auth/7
+GET  http://localhost:3000/auth/16
 content-Content-Type: application/json
 
 ### Find all users with a given email
-GET http://localhost:3000/auth?email=kikggo@example.com
+GET http://localhost:3000/auth?email=ayoub@batrich.com
 
 ### Delete a user with a given ID
-DELETE http://localhost:3000/auth/2
+DELETE http://localhost:3000/auth/7
 
 ### Update a user with a given ID
-PATCH http://localhost:3000/auth/4888
+PATCH http://localhost:3000/auth/8
 content-type: application/json    
 
 {
-  "password": "kkkkkkk"
+  "password": "patch 123"
 }
